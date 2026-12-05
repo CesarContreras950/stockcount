@@ -1,0 +1,29 @@
+{
+  "name": "stockcount",
+  "version": "0.1.0",
+  "description": "Lightweight inventory & cycle-count app for small shops and warehouses",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test",
+    "seed": "node scripts/seed.js"
+  },
+  "author": "Cesar Contreras",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
+    "chart.js": "^4.6.2",
+    "csv-parse": "^7.0.3",
+    "csv-stringify": "^6.9.0",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

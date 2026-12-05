@@ -1,0 +1,4 @@
+sku,name,unit,unit_cost,reorder_point,location,quantity
+BEAN-HOUSE,House blend beans 1kg,bag,14.50,8,Back room,20
+MUG-WHT,White ceramic mug,each,3.20,12,Front shelf,18
+CUP-12,12oz paper cups (50),sleeve,4.75,10,Back room,6

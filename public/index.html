@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StockCount: inventory and cycle counts for small shops</title>
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <div class="auth-wrap">
+    <div class="auth-card">
+      <div class="hero">
+        <h1>📦 StockCount</h1>
+        <p>Know what's on your shelves. Track stock, catch shrinkage with cycle counts, and reorder before you run out.</p>
+      </div>
+
+      <div class="panel" id="login-panel">
+        <h2>Log in</h2>
+        <form id="login-form">
+          <label>Email <input name="email" type="email" required autocomplete="email"></label>
+          <label>Password <input name="password" type="password" required autocomplete="current-password"></label>
+          <button type="submit">Log in</button>
+        </form>
+        <p class="muted">New here? <a href="#" id="show-signup">Create a free shop account</a></p>
+      </div>
+
+      <div class="panel" id="signup-panel" hidden>
+        <h2>Create your shop</h2>
+        <form id="signup-form">
+          <label>Shop name <input name="shopName" required maxlength="100"></label>
+          <label>Your name <input name="name" required maxlength="100" autocomplete="name"></label>
+          <label>Email <input name="email" type="email" required autocomplete="email"></label>
+          <label>Password (8+ characters) <input name="password" type="password" minlength="8" required autocomplete="new-password"></label>
+          <button type="submit">Create account</button>
+        </form>
+        <p class="muted">Already have an account? <a href="#" id="show-login">Log in</a></p>
+      </div>
+    </div>
+  </div>
+  <div id="toast"></div>
+  <script src="/js/api.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>
